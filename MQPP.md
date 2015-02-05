@@ -105,20 +105,119 @@ Response 22: MessageID
 Response 23: SenderClientType EncodedCharacterData MessageContent
 
 #Client Type
-|Type Value|3|2|1|0|Description      |
-|:--------:|-|-|-|-|-----------------|
-|     0    |0|0|0|0|Reserved         |
-|     1    |0|0|0|1|iOS              |
-|     2    |0|0|1|0|Android          |
-|     3    |0|0|1|1|Windows Phone    |
-|     4    |0|1|0|0|Firefox OS       |
-|     5    |0|1|0|1|Apple OS X       |
-|     6    |0|1|1|0|Windows          |
-|     7    |0|1|1|1|Linux            |
-|     8    |1|0|0|0|Firefox Add-on   |
-|     9    |1|0|0|1|Chrome App       |
-|    10    |1|0|1|0|Sarfai Pulgin    |
-|    11    |1|0|1|1|Opera Pulgin     |
-|    15    |1|1|1|1|Other Client     |
+<table>
+<tr>
+  <th align="center">Type Value</th>
+  <th>3</th>
+  <th>2</th>
+  <th>1</th>
+  <th>0</th>
+  <th>Description</th>
+</tr>
+<tr>
+  <td align="center">0</td>
+  <td>0</td>
+  <td>0</td>
+  <td>0</td>
+  <td>0</td>
+  <td>Reserved</td>
+</tr>
+<tr>
+  <td align="center">1</td>
+  <td>0</td>
+  <td>0</td>
+  <td>0</td>
+  <td>1</td>
+  <td>iOS</td>
+</tr>
+<tr>
+  <td align="center">2</td>
+  <td>0</td>
+  <td>0</td>
+  <td>1</td>
+  <td>0</td>
+  <td>Android</td>
+</tr>
+<tr>
+  <td align="center">3</td>
+  <td>0</td>
+  <td>0</td>
+  <td>1</td>
+  <td>1</td>
+  <td>Windows Phone</td>
+</tr>
+<tr>
+  <td align="center">4</td>
+  <td>0</td>
+  <td>1</td>
+  <td>0</td>
+  <td>0</td>
+  <td>Firefox OS</td>
+</tr>
+<tr>
+  <td align="center">5</td>
+  <td>0</td>
+  <td>1</td>
+  <td>0</td>
+  <td>1</td>
+  <td>Apple OS X</td>
+</tr>
+<tr>
+  <td align="center">6</td>
+  <td>0</td>
+  <td>1</td>
+  <td>1</td>
+  <td>0</td>
+  <td>Windows</td>
+</tr>
+<tr>
+  <td align="center">7</td>
+  <td>0</td>
+  <td>1</td>
+  <td>1</td>
+  <td>1</td>
+  <td>Linux</td>
+</tr>
+<tr>
+  <td align="center">8</td>
+  <td>1</td>
+  <td>0</td>
+  <td>0</td>
+  <td>0</td>
+  <td>Firefox Add-on</td>
+</tr>
+<tr>
+  <td align="center">9</td>
+  <td>1</td>
+  <td>0</td>
+  <td>0</td>
+  <td>1</td>
+  <td>Chrome App</td>
+</tr>
+<tr>
+  <td align="center">10</td>
+  <td>1</td>
+  <td>0</td>
+  <td>1</td>
+  <td>0</td>
+  <td>Sarfai Pulgin</td>
+</tr>
+<tr>
+  <td align="center">11</td>
+  <td>1</td>
+  <td>0</td>
+  <td>1</td>
+  <td>1</td>
+  <td>Opera Pulgin</td>
+</tr>
+<tr>
+  <td align="center">15</td>
+  <td>1</td>
+  <td>1</td>
+  <td>1</td>
+  <td>1</td>
+  <td>Other Client</td>
+</tr>
+</table>
 
 > 為了壓縮字節,Client Typt和Protocol Version是一個字節.
