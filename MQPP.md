@@ -64,7 +64,7 @@ Request 3: SubscribeCheck(half byte) ConnectionCheck(half byte)
 Response 4: IsNewTitle [MessageID]
 
 ##Publish Message Mode
-Request 5: PublishToken PublishAuthority EncodedCharacterData PublishContent
+Request 5: PublishToken PublishAuthority PublishContent
 
 Response 6: MessageID
 
@@ -75,7 +75,7 @@ Response 8: IsSuccess MessageID
 ##Pull Subscribe Message Mode
 Request 13: MessageID UserTonken
 
-Response 14: PublishToken EncodedCharacterData PublishContent
+Response 14: PublishToken PublishContent
 
 ##Get User Public Key
 Request 19: UserToken
@@ -83,10 +83,10 @@ Request 19: UserToken
 Response 20: UserPublicKeyWithSelfPublicKey
 
 ##Push Message to Someone Mode
-Request 15: ReceiverUserToken MessageID SecurityMessagePackageWithReceiverPublicKeyEncrypt(EncodedCharacterData MessageContent)
+Request 15: ReceiverUserToken MessageID SecurityMessagePackageWithReceiverPublicKeyEncrypt(MessageContent)
 
 ##Push Message to SomePeople Mode
-Request 16: ReceiverUserToken MessageID SecurityMessagePackageWithServerPublicKeyEncrypt(EncodedCharacterData MessageContent)
+Request 16: ReceiverUserToken MessageID SecurityMessagePackageWithServerPublicKeyEncrypt(MessageContent)
 
 > Server will decrypt message package and encrypt with receiver public key.
 
@@ -97,12 +97,14 @@ Response 17: SenderUserToken SenderClientType SecurityMessagePackage
 Response 18: SenderUserToken SenderClientType SecurityMessagePackage
 
 ##Send Push Message From Other Device
-Request 21: ReceiveClientDeviceID EncodedCharacterData MessageContent
+Request 21: ReceiveClientDeviceID MessageContent
 
 Response 22: MessageID 
 
 ##Receive Push Message From Other Device
-Response 23: SenderClientType EncodedCharacterData MessageContent
+Response 23: SenderClientType MessageContent
+
+> PublishContent/MessageContent Charset Encode is UTF-8.
 
 #Client Type
 <table>
