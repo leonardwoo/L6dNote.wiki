@@ -11,7 +11,7 @@
 ### payload
 
 ```
-{"pld":"example data"}
+example any data
 ```
 
 ### signature
@@ -31,12 +31,13 @@ custom context
 ## Result:
 
 ```
-base64UrlEncode(header) + "." + base64UrlEncode(${enc}(payload, ${key})) + "." + base64UrlEncode(signature)
+"$" + base64UrlEncode(header) + "$" + base64UrlEncode(${enc}(payload, ${key})) + "$" + base64UrlEncode(signature)
 ```
 
 ## ALG(HASHwithSALT/xDSA):
 
 - blk2b - blake2b
+- rmd16 - ripemd160
 - ed519 - ed25519
 
 ## ENC(AEADs):
